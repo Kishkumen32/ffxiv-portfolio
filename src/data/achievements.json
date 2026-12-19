@@ -1,6 +1,12 @@
 {
   "achievements": [
     {
+      "id": 3946,
+      "name": "Are You Listening?",
+      "obtained": "2026-12-19T07:57:27.000Z",
+      "timestamp": 1797667047
+    },
+    {
       "id": 3074,
       "name": "As Suits a Hero",
       "obtained": "2026-11-14T23:33:00.000Z",
@@ -8401,5 +8407,5 @@
       "timestamp": 1561821440
     }
   ],
-  "lastUpdated": "2026-12-19T04:36:18.448Z"
+  "lastUpdated": "2026-12-19T11:44:22.225Z"
 }
